@@ -203,7 +203,5 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE) for detai
 
 ## Contact
 
--   [GitHub](https://github.com/git-raghav)
--   [Twitter](https://x.com/raghavsayshii/)
--   [Instagram](https://www.instagram.com/raghavsayshii/)
--   [LinkedIn](https://www.linkedin.com/in/raghav-agarwal-5a7702293/)
+-   [GitHub](https://github.com/Maanav01)
+-   [LinkedIn](https://www.linkedin.com/in/maanav-singh-8b10882a0/)
